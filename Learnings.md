@@ -17,6 +17,9 @@ The bread-and-butter API for data analysis and engineering, in this project I us
 * **Data cleansing**: `df.drop(column), df.dropna(axis, how), df.round(decimal_points)`
 * **Metric Calculation**: `Multi-indexed groupby().mean(numeric_only=True)`
 
+## Data Visualisation with matplotlib
+Pandas has an in-built set of functions to visualise the dataframes. Apparently the default library used here is matplotlib and if I need to expand on in-built functionalities I can always import the whole library and play from there.
+
 ***
 # PostgreSQL + PGAdmin4
 A relational DB that is widely loved by many. This is more on database administration and database querying so nothing remarkable here yet. I just learnt how to manage roles and all.
